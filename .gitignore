@@ -1,0 +1,32 @@
+# ========================
+# Build & Dependency Dirs
+# ========================
+/node_modules
+/frontend/dist
+/backend/venv
+/backend/__pycache__
+/backend/app/__pycache__
+
+# ========================
+# Environment Variables
+# ========================
+# Never commit secrets. Matches .env, .env.local, .env.development, etc.
+.env
+*.env
+*.env.*.local
+!/.env.example # <-- The ! makes an exception, allowing .env.example files
+
+# ========================
+# OS & IDE Files
+# ========================
+.DS_Store
+.vscode/
+Thumbs.db
+
+# ========================
+# Log & Temp Files
+# ========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
